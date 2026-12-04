@@ -1,6 +1,26 @@
 Highlights & Source Specific Changes:
 Status: Stable
 
+===== 04 December 2026 =====
+
+* Android 17 December Update (v4.2) with December security patch.
+* Redesigned the volume panel.
+* Added volume panel position option (device default, left, or right).
+* Added Always-on Display timeout option.
+* Redesigned Play Integrity profiles.
+* Added a Use spoofing switch to turn off TrickyStore and Play Integrity Fix and clear the setup.
+* Simplified keybox import and on-device keybox generation in TrickyStore settings.
+* Rewritten the hiding mechanism and refactored the attestation stack for better reliability.
+* Refined Sprout dashboard and Link Sanitizer pages.
+* Improved the Link Sanitizer undo button in the clipboard overlay.
+* Fixed Settings search results going missing after an update.
+* Fixed stale updates in Updater and improved update streaming reliability.
+* Moved face unlock to the Clover face unlock service.
+* Fixed the network type icon on 5G standalone (SA) networks.
+* Restricted ADB root to debug builds.
+* Updated Chromium WebView to 158.0.8127.92
+* Various under-the-hood bug fixes, security improvements, and optimizations.
+
 ===== 12 November 2026 =====
 
 * Android 17 November Update (v4.1) with November security patch.
