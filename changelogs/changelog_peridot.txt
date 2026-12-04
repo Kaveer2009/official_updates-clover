@@ -3,6 +3,19 @@ Build type: Stable
 Device: POCO F6 / Redmi Turbo 3
 Device maintainer: Farrukh2002
 
+===== 04 December 2026 =====
+
+* Update the kernel to Linux 6.1.182 and merge the latest CLO tags.
+* Fix display flicker caused by the DRM valid clones check.
+* Undervolt the GPU one rail level below stock from 684 MHz to 1100 MHz.
+* Enable remote key provisioning for KeyMint attestation keys. [Partial]
+* Add an SDR to HDR ratio map to the display configuration.
+* Fix slow 5 GHz Wi-Fi in some regions by following the access point country code.
+* Redesign the Ulquiorra icon and add a subtle easter egg in it.
+* Fix Dolby codec and Dolby Vision build targets.
+* Remove a duplicate HDR type override at boot.
+* Fix SELinux denials for Qualcomm services and remove a duplicate audio label.
+
 ===== 12 November 2026 =====
 
 * Fix Bluetooth audio output routing.
