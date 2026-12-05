@@ -127,6 +127,22 @@
     "changelog": null
   },
   {
+    "codename": "pl2",
+    "name": "Nokia 6.1",
+    "brand": "Nokia",
+    "maintainer": {
+      "name": "ABHI",
+      "githubUrl": "https://github.com/Zoro-15"
+    },
+    "image": "images/devices/pl2.png",
+    "heroImage": "images/devices/download/pl2.png",
+    "released": false,
+    "version": null,
+    "datetime": null,
+    "variants": [],
+    "changelog": null
+  },
+  {
     "codename": "pong",
     "name": "Nothing Phone (2)",
     "brand": "Nothing",
