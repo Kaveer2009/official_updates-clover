@@ -19,6 +19,25 @@
     "changelog": "changelog_alioth.txt"
   },
   {
+    "codename": "pl2",
+    "name": "Nokia 6.1",
+    "brand": "Nokia",
+    "maintainer": {
+      "name": "ABHI",
+      "githubUrl": "https://github.com/Zoro-15"
+    },
+    "image": "images/devices/pl2.png",
+    "heroImage": "images/devices/download/pl2.png",
+    "released": true,
+    "version": "4.2",
+    "datetime": 1796488961,
+    "variants": [
+      "gms",
+      "vanilla"
+    ],
+    "changelog": "changelog_PL2.txt"
+  },
+  {
     "codename": "asteroids",
     "name": "Nothing Phone 3a/Pro",
     "brand": "Nothing",
@@ -138,22 +157,6 @@
     },
     "image": "images/devices/rhodep.png",
     "heroImage": "images/devices/download/rhodep.png",
-    "released": false,
-    "version": null,
-    "datetime": null,
-    "variants": [],
-    "changelog": null
-  },
-  {
-    "codename": "pl2",
-    "name": "Nokia 6.1",
-    "brand": "Nokia",
-    "maintainer": {
-      "name": "ABHI",
-      "githubUrl": "https://github.com/Zoro-15"
-    },
-    "image": "images/devices/pl2.png",
-    "heroImage": "images/devices/download/pl2.png",
     "released": false,
     "version": null,
     "datetime": null,
