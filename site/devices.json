@@ -319,6 +319,22 @@
     "changelog": "changelog_violet.txt"
   },
   {
+    "codename": "cas",
+    "name": "Xiaomi Mi 10 Ultra",
+    "brand": "Xiaomi",
+    "maintainer": {
+      "name": "Waddah",
+      "githubUrl": "https://github.com/wshamroukh"
+    },
+    "image": "images/devices/cas.png",
+    "heroImage": "images/devices/download/cas.png",
+    "released": false,
+    "version": null,
+    "datetime": null,
+    "variants": [],
+    "changelog": null
+  },
+  {
     "codename": "nabu",
     "name": "Xiaomi Pad 5",
     "brand": "Xiaomi",
