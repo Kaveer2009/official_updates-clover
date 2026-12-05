@@ -1,0 +1,46 @@
+{
+  "name": "Nokia 6.1",
+  "brand": "Nokia",
+  "tagline": "Experience the perfect blend of performance and customization with our Pixel-inspired custom ROM for your device.",
+  "maintainer": {
+    "name": "ABHI",
+    "githubUrl": "https://github.com/Zoro-15"
+  },
+  "installationGuide": {
+    "steps": [
+      {
+        "title": "Prerequisites",
+        "description": "• Ensure your device's <b>bootloader is unlocked</b>.<br>• Make sure you are on the latest <b>Android 10 stock firmware</b>.<br>• <b>Backup your data!</b> A clean flash will wipe all data."
+      },
+      {
+        "title": "Reboot To Fastboot",
+        "description": "Power off your device, plug it into your PC via USB, and hold <b>Volume Down + Power</b> (or run <code>adb reboot bootloader</code>)."
+      },
+      {
+        "title": "Flash Recovery (Boot Image)",
+        "description": "Verify connection with <code>fastboot devices</code>, then flash the boot image:<pre><code>fastboot flash boot boot.img</code></pre>"
+      },
+      {
+        "title": "Wipe Super Partition (First-Time / From Non-Dynamic ROM)",
+        "description": "If coming from stock or a ROM without retrofitted dynamic partitions, wipe super:<pre><code>fastboot wipe-super --slot=all super_empty.img</code></pre>"
+      },
+      {
+        "title": "Reboot To Recovery",
+        "description": "Boot into recovery:<pre><code>fastboot reboot recovery</code></pre><i>(Or hold <b>Volume Up + Power</b> while plugged into USB until the Android One logo appears, then release Power while keeping Volume Up held.)</i>"
+      },
+      {
+        "title": "Wipe Data",
+        "description": "In recovery, select <b>Factory Reset → Format data/factory reset</b> and confirm."
+      },
+      {
+        "title": "Flash Clover ROM",
+        "description": "Select <b>Apply Update → Apply from ADB</b> and sideload the ROM:<pre><code>adb sideload CloverProject*.zip</code></pre>"
+      },
+      {
+        "title": "Reboot",
+        "description": "Select <b>Reboot system now</b>. The first boot may take a few minutes. Enjoy Clover!"
+      }
+    ],
+    "warning": "Incorrect installation may brick your device. We are not responsible for any damage to your device. Proceed at your own risk."
+  }
+}
